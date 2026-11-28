@@ -1,4 +1,4 @@
-const CACHE_NAME = 'compas-cache-v42';
+const CACHE_NAME = 'compas-cache-v43';
 const FILES_TO_CACHE = [
   './index.html',
   './manifest.json',
